@@ -44,14 +44,17 @@
     .seal-overlay {
       position: fixed;
       inset: 0;
-      z-index: 50;
+      z-index: 999;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 1.25rem;
       background: radial-gradient(circle at top, #fffaf0 0%, #f3e8d6 100%);
-      transition: opacity 0.65s ease, visibility 0.65s ease;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
     }
 
     .seal-overlay.is-hidden {
@@ -69,8 +72,8 @@
     }
 
     .seal-btn {
-      width: 112px;
-      height: 112px;
+      width: 118px;
+      height: 118px;
       border-radius: 50%;
       border: 2px solid var(--accent-gold-light);
       background: radial-gradient(circle at 35% 30%, #8f2935, var(--accent-maroon) 75%);
@@ -84,8 +87,9 @@
       transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .seal-btn:hover {
-      transform: scale(1.05);
+    .seal-overlay:hover .seal-btn,
+    .seal-btn:active {
+      transform: scale(1.06);
       box-shadow: 0 18px 38px rgba(110, 31, 40, 0.35), inset 0 0 0 4px rgba(231, 203, 139, 0.4);
     }
 
@@ -270,217 +274,4 @@
 
     .btn-primary {
       background: var(--accent-maroon);
-      color: #fffaf0;
-      border: 1px solid var(--accent-maroon);
-    }
-
-    .btn-primary:hover {
-      background: #55161e;
-    }
-
-    .btn-secondary {
-      background: var(--bg-card);
-      color: var(--ink);
-      border: 1px solid var(--border-soft);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--accent-maroon);
-      color: var(--accent-maroon);
-    }
-
-    /* Dinner Illustration / Card */
-    .dinner-time {
-      font-family: var(--font-serif);
-      font-size: 2rem;
-      color: var(--accent-maroon);
-      font-weight: 600;
-      margin: 0.35rem 0 0.75rem;
-    }
-
-    .tablescape-visual {
-      max-width: 460px;
-      margin: 1.75rem auto 0;
-      border-radius: 16px;
-      overflow: hidden;
-      border: 1px solid var(--border-soft);
-      background: var(--bg-card);
-      padding: 1rem;
-    }
-
-    .tablescape-visual svg {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    /* Venue Details Collapsible */
-    .venue-details-panel {
-      max-width: 500px;
-      margin: 1.25rem auto 0;
-      padding: 1.15rem 1.35rem;
-      border-radius: 14px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      font-size: 0.94rem;
-      color: var(--ink-muted);
-      display: none;
-    }
-
-    .venue-details-panel.is-open {
-      display: block;
-    }
-
-    /* Footer */
-    .signoff {
-      margin-top: 1rem;
-    }
-
-    .signoff p {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 1.3rem;
-      color: var(--ink-muted);
-    }
-
-    .signoff strong {
-      display: block;
-      font-family: var(--font-serif);
-      font-size: 2.2rem;
-      font-weight: 500;
-      color: var(--ink);
-      margin-top: 0.25rem;
-    }
-
-    .replay-btn {
-      margin-top: 1.5rem;
-      background: transparent;
-      border: 1px solid var(--border-soft);
-      color: var(--ink-muted);
-      padding: 0.55rem 1.15rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-
-    .replay-btn:hover {
-      color: var(--accent-maroon);
-      border-color: var(--accent-maroon);
-    }
-  </style>
-</head>
-<body>
-  <!-- Wax Seal Intro Overlay -->
-  <div class="seal-overlay" id="sealOverlay" role="dialog" aria-label="Open wedding invitation">
-    <div class="seal-monogram">M &amp; R</div>
-    <button type="button" class="seal-btn" id="openSealBtn" aria-label="Touch the seal to open">
-      M&amp;R
-    </button>
-    <p class="seal-hint">Touch the seal to open</p>
-  </div>
-
-  <main class="invitation" id="top">
-    <p class="eyebrow">Together with our families</p>
-    <h1 class="couple-title">Murali <em>&amp;</em> Rama</h1>
-    <div class="sparkle" aria-hidden="true">✧</div>
-    <p class="lead-invite">
-      We invite you to celebrate our wedding and bless the beginning of our life together.
-    </p>
-    <a href="#the-date" class="scroll-link">Scroll to discover ⌄</a>
-
-    <div class="flourish" aria-hidden="true">❦</div>
-
-    <!-- Date & Scratch Reveal -->
-    <section id="the-date" aria-labelledby="dateHeading">
-      <h2 class="section-heading" id="dateHeading">The Date</h2>
-      <p class="muted-note">Scratch the gold to reveal our wedding date</p>
-
-      <div class="scratch-box">
-        <div class="date-reveal" id="dateReveal">
-          <div class="date-cell">
-            <strong>11</strong>
-            <span>Day</span>
-          </div>
-          <div class="date-cell">
-            <strong>December</strong>
-            <span>Month</span>
-          </div>
-          <div class="date-cell">
-            <strong>2026</strong>
-            <span>Year</span>
-          </div>
-        </div>
-        <canvas id="scratchCanvas" aria-label="Gold scratch layer over wedding date"></canvas>
-      </div>
-
-      <button type="button" class="reveal-btn" id="revealBtn">Reveal without scratching</button>
-
-      <h3 class="sub-heading">Muhurtham Night at 04:10 hrs</h3>
-      <p class="muted-note"><em>(Early hours of Saturday)</em></p>
-
-      <div class="actions-row">
-        <button type="button" class="btn btn-primary" id="saveCalendarBtn">Save to calendar</button>
-      </div>
-    </section>
-
-    <div class="flourish" aria-hidden="true">❦</div>
-
-    <!-- Wedding Dinner -->
-    <section id="dinner" aria-labelledby="dinnerHeading">
-      <p class="eyebrow">Join us for</p>
-      <h2 class="section-heading" id="dinnerHeading">The Wedding Dinner</h2>
-      <p class="dinner-time">7:00 PM</p>
-      <p class="lead-invite" style="margin-bottom: 0;">
-        There’s a place for you at our table. Please join us for dinner with both our families.
-      </p>
-
-      <div class="tablescape-visual">
-        <svg viewBox="0 0 440 190" role="img" aria-label="An illustrated wedding tablescape with jasmine, white roses and candlelight">
-          <rect width="440" height="190" rx="12" fill="#fbf4e6" />
-          <ellipse cx="220" cy="146" rx="170" ry="24" fill="#efe2c8" />
-          <line x1="70" y1="146" x2="370" y2="146" stroke="#c69c48" stroke-width="1.5" stroke-dasharray="4 4" />
-          <!-- Candles -->
-          <rect x="115" y="102" width="10" height="36" rx="3" fill="#fffdf9" stroke="#d4b475" />
-          <path d="M120 86 Q126 94 120 101 Q114 94 120 86 Z" fill="#e59a2b" />
-          <rect x="315" y="102" width="10" height="36" rx="3" fill="#fffdf9" stroke="#d4b475" />
-          <path d="M320 86 Q326 94 320 101 Q314 94 320 86 Z" fill="#e59a2b" />
-          <!-- Center Floral Arrangement (Roses & Jasmine) -->
-          <circle cx="220" cy="118" r="24" fill="#fffdf9" stroke="#7c9473" stroke-width="2" />
-          <circle cx="204" cy="114" r="10" fill="#ffffff" stroke="#d8c3a5" />
-          <circle cx="236" cy="114" r="10" fill="#ffffff" stroke="#d8c3a5" />
-          <circle cx="220" cy="106" r="11" fill="#fffaf2" stroke="#c69c48" />
-          <circle cx="192" cy="124" r="4" fill="#fffdf9" stroke="#c69c48" />
-          <circle cx="248" cy="124" r="4" fill="#fffdf9" stroke="#c69c48" />
-          <circle cx="220" cy="126" r="4" fill="#fffdf9" stroke="#c69c48" />
-        </svg>
-      </div>
-    </section>
-
-    <div class="flourish" aria-hidden="true">❦</div>
-
-    <!-- Venue -->
-    <section id="venue" aria-labelledby="venueHeading">
-      <h2 class="section-heading" id="venueHeading">The Venue</h2>
-      <h3 class="sub-heading" style="margin-top: 0.5rem;">Wedding Function Hall</h3>
-      <p class="muted-note">
-        Main Road, Near Town Center<br />
-        Andhra Pradesh, India
-      </p>
-
-      <div class="actions-row">
-        <a
-          href="https://maps.google.com/?q=Andhra+Pradesh+India"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-primary"
-        >
-          Get directions
-        </a>
-        <button type="button" class="btn btn-secondary" id="toggleVenueBtn" aria-expanded="false">
-          View hall details
-        </button>
-      </div>
-
-      <div class="venue-details-panel" id="venueDetailsPanel">
-        Parking is available near the main entrance. Please arrive 15–20 minutes prior to the muhurtham timing so
-
+      color: #fffaf0
