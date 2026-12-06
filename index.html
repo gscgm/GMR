@@ -8,17 +8,20 @@
 <style>
 body{margin:0;background:#5A0A0A;font-family:'Noto Serif Telugu',serif;text-align:center;color:#3a1a0a}
 .page{max-width:440px;margin:0 auto;background:#FFF8E1}
-#landing{min-height:100vh;position:relative;background:#FFF8E1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0}
-.banner{width:100%;display:block}
-.center{position:relative;text-align:center;background:#FFFBEB;border:2px solid #B9973F;border-radius:16px;padding:14px 12px;box-shadow:0 0 0 5px #FFFBEB,0 0 0 6px #D4AF37;max-width:380px;width:calc(100% - 28px);margin:14px}
-.seal{width:100px;height:100px;margin:12px auto 0;cursor:pointer;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#FFFDE7,#F7E9C0 45%,#E8D5A0 70%,#D4BE85);border-radius:48% 52% 55% 45% / 52% 48% 52% 48%;box-shadow:0 8px 20px rgba(0,0,0,.25);border:2px solid #E8D5A0}
-.seal:before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(160,130,60,.35);border-radius:50% 48% 52% 50% / 48% 52% 48% 52%}
-.seal span{font-size:30px;color:#7A0A0A;line-height:1;font-weight:900}
-.touch{margin-top:12px;background:#8B1A1A;color:#FFE9A8;border-radius:25px;padding:11px 22px;font-weight:700;font-size:16px;display:inline-block}
-.small{font-size:13px;color:#8A6A1F;line-height:1.7}
+#landing{min-height:100vh;background:#FFF8E1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0}
 #invitation{display:none;background:#FFF8E1;padding:0}
+#invitation:target{display:block}
+#invitation:target ~ #landing{display:none}
+.banner{width:100%;display:block;background:#FFFBEB;min-height:200px}
+.center{position:relative;text-align:center;background:#FFFBEB;border:2px solid #B9973F;border-radius:16px;padding:14px 12px;box-shadow:0 0 0 5px #FFFBEB,0 0 0 6px #D4AF37;max-width:380px;width:calc(100% - 28px);margin:14px}
+/* IMAGE SEAL - NO TEXT */
+.seal-img{width:140px;height:140px;border-radius:50%;object-fit:cover;display:block;margin:14px auto 4px;border:4px solid #B9973F;box-shadow:0 8px 20px rgba(0,0,0,.3);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(184,151,63,.6)}70%{transform:scale(1.06);box-shadow:0 0 0 14px rgba(184,151,63,0)}100%{transform:scale(1)}}
+.touch{display:block;margin-top:8px;background:#8B1A1A;color:#FFE9A8;border-radius:25px;padding:14px 22px;font-weight:700;font-size:17px;text-decoration:none}
+.tap-hint{font-size:13px;color:#8A6A1F;margin-top:8px}
+.small{font-size:13px;color:#8A6A1F;line-height:1.7}
 .topbar{background:#8B1A1A;color:#FFE9A8;padding:10px;font-size:14px}
-.side{position:relative;background:#FFF8E1;border-left:10px solid #8B1A1A;border-right:10px solid #8B1A1A;padding:14px 10px}
+.side{background:#FFF8E1;border-left:10px solid #8B1A1A;border-right:10px solid #8B1A1A;padding:14px 10px}
 .card{border:3px double #B9973F;margin:10px;padding:16px 10px;background:#FFFEF7;border-radius:10px}
 .goldline{height:3px;background:linear-gradient(to right,transparent,#D4AF37,transparent);margin:12px 0}
 .names{font-size:30px;color:#8B1A1A;font-weight:900;line-height:1.5;margin:12px 0}
@@ -41,31 +44,14 @@ body{margin:0;background:#5A0A0A;font-family:'Noto Serif Telugu',serif;text-alig
 .white{background:#fff;color:#8A6A1F;border:1.5px solid #C9A44A}
 .venueimg{width:100%;height:150px;object-fit:cover;border-radius:12px;border:1.5px solid #C9A44A}
 </style>
-<noscript><style>#invitation{display:block!important}</style></noscript>
 </head>
 <body>
 <div class="page">
 
-<!-- పేజీ 1: LANDING - GANESH ONLY -->
-<div id="landing">
-<img class="banner" src="ganesha-banner.jpg" alt="శ్రీ గణేశుడు - అరటి ఆకులు, మామిడి ఆకులు" onclick="openCard()" onerror="this.style.display='none'">
-<div class="center">
-<div style="color:#8B1A1A;font-size:20px;font-weight:700">|| శ్రీ గణేశ నమః ||</div>
-<div class="small">శ్రీరస్తు &nbsp; శుభమస్తు &nbsp; శుభలేఖ</div>
-<div style="font-size:26px;font-weight:700;color:#8B1A1A;margin-top:10px">మురళీ కృష్ణ &amp; రామ దేవి</div>
-<div style="font-size:13px;color:#8A6A1F">వివాహ మహోత్సవ ఆహ్వాన శుభపత్రిక</div>
-<div style="font-size:20px;margin-top:6px">🍌 🍃 🌼 🍃 🍌</div>
-<div class="seal" onclick="openCard()"><span>ము<br>రా</span></div>
-<div class="touch" onclick="openCard()">🪔 సీల్‌ను తాకి తెరవండి 🪔</div>
-<div class="small" style="margin-top:10px">26 . 02 . 2027 | గోర్లె పేట, రణస్థలం</div>
-</div>
-</div>
-
-<!-- పేజీ 2: INVITATION - BRIDE GROOM ANIMATION ONLY -->
 <div id="invitation">
 <div class="topbar">🍃 🌿 శ్రీరస్తు &nbsp; శుభమస్తు &nbsp; శుభలేఖ 🌿 🍃</div>
 <div style="color:#8B1A1A;font-size:17px;font-weight:700;padding:10px">బంధు మిత్రుల అభినందనలతో...</div>
-<img class="banner" src="bride-groom.jpg" alt="వధూవరులు - అనిమేషన్, అరటి ఆకులు" onerror="this.style.display='none'">
+<img class="banner" src="bride-groom.jpg" alt="వధూవరులు - అనిమేషన్">
 <div class="side">
 <div class="card">
 <div style="color:#8B1A1A;font-size:20px;font-weight:700">|| శ్రీ గణేశ నమః ||</div>
@@ -86,17 +72,5 @@ body{margin:0;background:#5A0A0A;font-family:'Noto Serif Telugu',serif;text-alig
 <div class="heading">🌼 ముహూర్తానికి 🌼</div>
 <div class="count"><div><b id="d">--</b><small>రోజులు</small></div><div><b id="h">--</b><small>గంటలు</small></div><div><b id="m">--</b><small>నిమిషాలు</small></div><div><b id="s">--</b><small>సెకన్లు</small></div></div>
 <div class="heading">🌼 కార్యక్రమ వివరాలు 🌼</div>
-<div class="ev"><img src="https://images.unsplash.com/photo-1615486364134-c054d4a0e15e?w=800&q=80" alt="పసుపు" onerror="this.style.display='none'"><div class="txt"><h3>🌼 పసుపు</h3><p>24 ఫిబ్రవరి 2027, బుధవారం | గోర్లె పేట</p></div></div>
-<div class="ev"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="రిసెప్షన్" onerror="this.style.display='none'"><div class="txt"><h3>🪔 రిసెప్షన్</h3><p>25 ఫిబ్రవరి 2027, గురువారం | గోర్లె పేట</p></div></div>
-<div class="ev"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&q=80" alt="ముహూర్తం" onerror="this.style.display='none'"><div class="txt"><h3>🛕 ముహూర్తం</h3><p>26 ఫిబ్రవరి 2027, శుక్రవారం | ఉదయం 3:00 గంటలకు<br>గోర్లె పేట, రణస్థలం | జీలకర్ర బెల్లం, సప్తపది</p></div></div>
-<div class="ev"><img src="https://images.unsplash.com/photo-1604608672516-f1b9b1d37076?w=800&q=80" alt="వ్రతం" onerror="this.style.display='none'"><div class="txt"><h3>🙏 శ్రీ సత్యనారాయణ స్వామి వ్రతం</h3><p>26 ఫిబ్రవరి 2027 | గోర్లె పేట</p></div></div>
-<div class="heading">కుటుంబాలు</div>
-<div class="fam"><h3>🤵 వరుని కుటుంబం</h3><p><b>వరుడు:</b> చి|| మురళీ కృష్ణ<br><b>తండ్రి:</b> దివంగత శ్రీ సూర్య నారాయణ<br><b>తల్లి:</b> శ్రీమతి చిన్న<br>గోర్లె పేట, రణస్థలం</p></div>
-<div class="fam"><h3>👰 వధువు కుటుంబం</h3><p><b>వధువు:</b> చి||లా||సౌ|| రామ దేవి<br><b>తండ్రి:</b> శ్రీ స్వామి నాయుడు<br><b>తల్లి:</b> శ్రీమతి జయలక్ష్మి<br><b>బెజ్జిపురం, లావేరు</b></p></div>
-<div class="heading">వేదిక</div>
-<img class="venueimg" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80" alt="వేదిక" onerror="this.style.display='none'">
-<p style="font-size:15px;line-height:1.8">📍 <b>గోర్లె పేట, కృష్ణాపురం, రణస్థలం</b><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Gorle+Peta+Krishnapuram+Ranastalam+Andhra+Pradesh" target="_blank" style="color:#8B1A1A;font-weight:bold">గూగుల్ మ్యాప్స్‌లో చూడండి →</a></p>
-<div class="heading">ఆహ్వానించువారు:</div>
-<p style="font-size:16px;line-height:2;color:#8B1A1A;font-weight:700">శ్రీమతి చిన్న<br>బంధు మిత్రుల అభినందనలతో...</p>
-<div class="heading">సంప్రదించండి</div>
-<p style="font-size:15px;line-height:2"><a href="tel:+919441382846" style="color:#8B1A1A;font-weight:bold">📞 పెద్ద బావగారు: 94413 82846</a><br><a href="tel:+918886939456" style="color:#8B1A1A;font-weight:bold">📞 బావగారు: 88869 39456</a><br><a href="tel
+<div class="ev"><img src="https://images.unsplash.com/photo-1615486364134-c054d4a0e15e?w=800&q=80" alt="పసుపు"><div class="txt"><h3>🌼 పసుపు</h3><p>24 ఫిబ్రవరి 2027, బుధవారం | గోర్లె పేట</p></div></div>
+<div class="ev"><img src="https://images.unsplash.com/photo-151974
