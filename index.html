@@ -6,19 +6,14 @@
 <title>మురళీ కృష్ణ &amp; రామ దేవి | వివాహ శుభలేఖ</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Telugu:wght@600;700;900&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#5A0A0A;font-family:'Noto Serif Telugu',serif;text-align:center;color:#3a1a0a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFF8E1;font-family:'Noto Serif Telugu',serif;text-align:center;color:#3a1a0a}
 .page{max-width:440px;margin:0 auto;background:#FFF8E1}
-#landing{min-height:100vh;background:#FFF8E1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0}
-#invitation{display:none;background:#FFF8E1;padding:0}
-#invitation:target{display:block}
-#invitation:target ~ #landing{display:none}
-.banner{width:100%;display:block;background:#FFFBEB;min-height:200px}
-.center{position:relative;text-align:center;background:#FFFBEB;border:2px solid #B9973F;border-radius:16px;padding:14px 12px;box-shadow:0 0 0 5px #FFFBEB,0 0 0 6px #D4AF37;max-width:380px;width:calc(100% - 28px);margin:14px}
-/* IMAGE SEAL - NO TEXT */
-.seal-img{width:140px;height:140px;border-radius:50%;object-fit:cover;display:block;margin:14px auto 4px;border:4px solid #B9973F;box-shadow:0 8px 20px rgba(0,0,0,.3);animation:pulse 1.6s infinite}
-@keyframes pulse{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(184,151,63,.6)}70%{transform:scale(1.06);box-shadow:0 0 0 14px rgba(184,151,63,0)}100%{transform:scale(1)}}
-.touch{display:block;margin-top:8px;background:#8B1A1A;color:#FFE9A8;border-radius:25px;padding:14px 22px;font-weight:700;font-size:17px;text-decoration:none}
-.tap-hint{font-size:13px;color:#8A6A1F;margin-top:8px}
+.banner{width:100%;display:block}
+.center{background:#FFFBEB;border:2px solid #B9973F;border-radius:16px;padding:14px 12px;margin:14px;box-shadow:0 0 0 5px #FFFBEB,0 0 0 6px #D4AF37}
+.seal-img{width:140px;height:140px;border-radius:50%;object-fit:cover;display:block;margin:14px auto 4px;border:4px solid #B9973F;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.touch{display:block;margin:10px 14px;background:#8B1A1A;color:#FFE9A8;border-radius:25px;padding:14px 22px;font-weight:700;font-size:17px;text-decoration:none}
 .small{font-size:13px;color:#8A6A1F;line-height:1.7}
 .topbar{background:#8B1A1A;color:#FFE9A8;padding:10px;font-size:14px}
 .side{background:#FFF8E1;border-left:10px solid #8B1A1A;border-right:10px solid #8B1A1A;padding:14px 10px}
@@ -48,6 +43,22 @@ body{margin:0;background:#5A0A0A;font-family:'Noto Serif Telugu',serif;text-alig
 <body>
 <div class="page">
 
+<!-- LANDING - GANESH IMAGE -->
+<img class="banner" src="ganesha-banner.jpg" alt="శ్రీ గణేశుడు">
+<div class="center">
+<div style="color:#8B1A1A;font-size:20px;font-weight:700">|| శ్రీ గణేశ నమః ||</div>
+<div class="small">శ్రీరస్తు &nbsp; శుభమస్తు &nbsp; శుభలేఖ</div>
+<div style="font-size:26px;font-weight:700;color:#8B1A1A;margin-top:10px">మురళీ కృష్ణ &amp; రామ దేవి</div>
+<div style="font-size:13px;color:#8A6A1F">వివాహ మహోత్సవ ఆహ్వాన శుభపత్రిక</div>
+<div style="font-size:20px;margin-top:6px">🍌 🍃 🌼 🍃 🍌</div>
+<!-- IMAGE SEAL - NO MU RA TEXT - TAP TO SCROLL DOWN -->
+<a href="#invitation"><img class="seal-img" src="seal.jpg" alt="సీల్ తాకండి"></a>
+<div style="font-size:13px;color:#8A6A1F">👆 సీల్ చిత్రాన్ని తాకండి 👆</div>
+<a class="touch" href="#invitation">🪔 శుభలేఖ తెరవండి 🪔</a>
+<div class="small" style="margin-top:10px">26 . 02 . 2027 | గోర్లె పేట, రణస్థలం</div>
+</div>
+
+<!-- SECOND PAGE - BRIDE GROOM ANIMATION - SAME PAGE, SCROLL DOWN -->
 <div id="invitation">
 <div class="topbar">🍃 🌿 శ్రీరస్తు &nbsp; శుభమస్తు &nbsp; శుభలేఖ 🌿 🍃</div>
 <div style="color:#8B1A1A;font-size:17px;font-weight:700;padding:10px">బంధు మిత్రుల అభినందనలతో...</div>
@@ -68,9 +79,4 @@ body{margin:0;background:#5A0A0A;font-family:'Noto Serif Telugu',serif;text-alig
 <div style="font-size:14px;color:#555">(శ్రీ స్వామి నాయుడు &amp; శ్రీమతి జయలక్ష్మి గార్ల కుమార్తె)</div>
 <div class="goldline"></div>
 <div style="font-size:16px;line-height:2;color:#5A2A0A">కావున తామెల్లరు విచ్చేసి<br>నూతన వధూవరులను ఆశీర్వదించి<br>మా ఆనందమును పంచుకోగలరని మనవి.</div>
-<div class="date" style="margin-top:10px">కళ్యాణ వేదిక:<br>గోర్లె పేట, కృష్ణాపురం, రణస్థలం<br>శ్రీకాకుళం జిల్లా, ఆంధ్రప్రదేశ్</div>
-<div class="heading">🌼 ముహూర్తానికి 🌼</div>
-<div class="count"><div><b id="d">--</b><small>రోజులు</small></div><div><b id="h">--</b><small>గంటలు</small></div><div><b id="m">--</b><small>నిమిషాలు</small></div><div><b id="s">--</b><small>సెకన్లు</small></div></div>
-<div class="heading">🌼 కార్యక్రమ వివరాలు 🌼</div>
-<div class="ev"><img src="https://images.unsplash.com/photo-1615486364134-c054d4a0e15e?w=800&q=80" alt="పసుపు"><div class="txt"><h3>🌼 పసుపు</h3><p>24 ఫిబ్రవరి 2027, బుధవారం | గోర్లె పేట</p></div></div>
-<div class="ev"><img src="https://images.unsplash.com/photo-151974
+<div class="date" style="margin-top:10px">కళ్యాణ వేద
