@@ -30,15 +30,20 @@ body{margin:0;background:#2B0A0A;font-family:'Noto Serif Telugu',serif;text-alig
 .count div{border:1.5px solid #C9A44A;border-radius:6px;padding:10px 0;flex:1;background:#FFF8E1}
 .count b{font-size:26px;color:#8B1A1A;display:block}
 .count small{font-size:12px;color:#8B1A1A}
-.ev{border:1.5px solid #C9A44A;border-radius:10px;padding:12px;margin:10px 0;text-align:left;background:#fff;display:flex;gap:10px;align-items:center}
-.ev h3{color:#8B1A1A;margin:0;font-size:18px;line-height:1.4}
+.ev{border:1.5px solid #C9A44A;border-radius:12px;padding:0;margin:12px 0;text-align:left;background:#fff;overflow:hidden}
+.ev img{width:100%;height:140px;object-fit:cover;display:block}
+.ev .txt{padding:12px}
+.ev h3{color:#8B1A1A;margin:0;font-size:19px;line-height:1.4}
 .ev p{font-size:14px;margin:4px 0 0;color:#333}
-.fam{border:1.5px solid #C9A44A;border-radius:10px;padding:14px;margin:10px 0;background:#fff;text-align:left}
+.fam{border:1.5px solid #C9A44A;border-radius:12px;padding:0;margin:12px 0;background:#fff;text-align:left;overflow:hidden}
+.fam img{width:100%;height:120px;object-fit:cover;display:block}
+.fam .txt{padding:14px}
 .fam h3{color:#8B1A1A;margin:0;line-height:1.4}
 .fam p{font-size:15px;line-height:1.9;color:#333;margin-top:8px}
 .btn{display:block;padding:13px;border-radius:25px;font-weight:700;text-decoration:none;margin:10px 0;font-size:16px}
 .green{background:#1A8A4A;color:#fff}
 .white{background:#fff;color:#8A6A1F;border:1.5px solid #C9A44A}
+.venueimg{width:100%;height:150px;object-fit:cover;border-radius:12px;border:1.5px solid #C9A44A}
 </style>
 <noscript><style>#invitation{display:block!important}</style></noscript>
 </head>
@@ -72,23 +77,56 @@ body{margin:0;background:#2B0A0A;font-family:'Noto Serif Telugu',serif;text-alig
 <div style="font-size:34px">🛕 🪔 🙏</div>
 <div style="color:#8B1A1A;font-size:23px;font-weight:700">శ్రీ గణేశాయ నమః</div>
 <div class="small">పెద్దల ఆశీస్సులతో, దేవుని కృపతో</div>
+<img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=80" alt="వివాహం" style="width:100%;height:160px;object-fit:cover;border-radius:12px;border:2px solid #D4AF37;margin:12px 0" onerror="this.style.display='none'">
 <div class="goldline"></div>
 <div style="font-size:18px;line-height:1.9;color:#5A2A0A">మా వివాహ మహోత్సవానికి<br>మిమ్ములను సాదరంగా<br>ఆహ్వానిస్తున్నాము</div>
 <div class="names">మురళీ కృష్ణ<br>❤️<br>రామ దేవి</div>
 <div class="goldline"></div>
 <div class="date">26 ఫిబ్రవరి 2027 | ఉదయం 3:00 గంటలకు<br>గోర్లె పేట, కృష్ణాపురం, రణస్థలం<br>శ్రీకాకుళం, ఆంధ్రప్రదేశ్</div>
+
 <div class="heading">🌼 ముహూర్తానికి 🌼</div>
 <div class="count"><div><b id="d">--</b><small>రోజులు</small></div><div><b id="h">--</b><small>గంటలు</small></div><div><b id="m">--</b><small>నిమిషాలు</small></div><div><b id="s">--</b><small>సెకన్లు</small></div></div>
+
 <div class="heading">🌼 కార్యక్రమ వివరాలు 🌼</div>
-<div class="ev"><div style="font-size:30px">🌼</div><div><h3>పసుపు</h3><p>24 ఫిబ్రవరి 2027 | గోర్లె పేట</p></div></div>
-<div class="ev"><div style="font-size:30px">🪔</div><div><h3>రిసెప్షన్</h3><p>25 ఫిబ్రవరి 2027 | గోర్లె పేట</p></div></div>
-<div class="ev"><div style="font-size:30px">🛕</div><div><h3>ముహూర్తం</h3><p>26 ఫిబ్రవరి 2027 | ఉదయం 3:00 గంటలకు | గోర్లె పేట, రణస్థలం</p></div></div>
-<div class="ev"><div style="font-size:30px">🙏</div><div><h3>శ్రీ సత్యనారాయణ స్వామి వ్రతం</h3><p>26 ఫిబ్రవరి 2027 | గోర్లె పేట</p></div></div>
+
+<!-- 1. PASUPU -->
+<div class="ev">
+<img src="https://images.unsplash.com/photo-1615486364134-c054d4a0e15e?w=800&q=80" alt="పసుపు" onerror="this.style.display='none'">
+<div class="txt"><h3>🌼 పసుపు</h3><p>24 ఫిబ్రవరి 2027 | గోర్లె పేట<br>పసుపు, కుంకుమ, పూలతో వేడుక</p></div>
+</div>
+
+<!-- 2. RECEPTION -->
+<div class="ev">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="రిసెప్షన్" onerror="this.style.display='none'">
+<div class="txt"><h3>🪔 రిసెప్షన్</h3><p>25 ఫిబ్రవరి 2027 | గోర్లె పేట<br>వధూవరులను ఆశీర్వదించండి</p></div>
+</div>
+
+<!-- 3. MUHURTHAM -->
+<div class="ev">
+<img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&q=80" alt="ముహూర్తం" onerror="this.style.display='none'">
+<div class="txt"><h3>🛕 ముహూర్తం</h3><p>26 ఫిబ్రవరి 2027 | ఉదయం 3:00 గంటలకు<br>గోర్లె పేట, రణస్థలం<br>జీలకర్ర బెల్లం, సప్తపది</p></div>
+</div>
+
+<!-- 4. VRATHAM -->
+<div class="ev">
+<img src="https://images.unsplash.com/photo-1604608672516-f1b9b1d37076?w=800&q=80" alt="వ్రతం" onerror="this.style.display='none'">
+<div class="txt"><h3>🙏 శ్రీ సత్యనారాయణ స్వామి వ్రతం</h3><p>26 ఫిబ్రవరి 2027 | గోర్లె పేట<br>స్వామి వారి పూజ, ప్రసాదం</p></div>
+</div>
+
 <div class="heading">కుటుంబాలు</div>
-<div class="fam"><h3>🤵 వరుని కుటుంబం</h3><p><b>వరుడు:</b> మురళీ కృష్ణ<br><b>తండ్రి:</b> దివంగత శ్రీ సూర్య నారాయణ<br><b>తల్లి:</b> శ్రీమతి చిన్న<br>గోర్లె పేట, రణస్థలం</p></div>
-<div class="fam"><h3>👰 వధువు కుటుంబం</h3><p><b>వధువు:</b> రామ దేవి<br><b>తండ్రి:</b> శ్రీ స్వామి నాయుడు<br><b>తల్లి:</b> శ్రీమతి జయలక్ష్మి<br><b>బెజ్జిపురం, లావేరు</b></p></div>
+<div class="fam">
+<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&q=80" alt="వరుని కుటుంబం" onerror="this.style.display='none'">
+<div class="txt"><h3>🤵 వరుని కుటుంబం</h3><p><b>వరుడు:</b> మురళీ కృష్ణ<br><b>తండ్రి:</b> దివంగత శ్రీ సూర్య నారాయణ<br><b>తల్లి:</b> శ్రీమతి చిన్న<br>గోర్లె పేట, రణస్థలం</p></div>
+</div>
+<div class="fam">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="వధువు కుటుంబం" onerror="this.style.display='none'">
+<div class="txt"><h3>👰 వధువు కుటుంబం</h3><p><b>వధువు:</b> రామ దేవి<br><b>తండ్రి:</b> శ్రీ స్వామి నాయుడు<br><b>తల్లి:</b> శ్రీమతి జయలక్ష్మి<br><b>బెజ్జిపురం, లావేరు</b></p></div>
+</div>
+
 <div class="heading">వేదిక</div>
+<img class="venueimg" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80" alt="వేదిక" onerror="this.style.display='none'">
 <p style="font-size:15px;line-height:1.8">📍 <b>గోర్లె పేట, కృష్ణాపురం, రణస్థలం</b><br>శ్రీకాకుళం జిల్లా, ఆంధ్రప్రదేశ్<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Gorle+Peta+Krishnapuram+Ranastalam+Andhra+Pradesh" target="_blank" style="color:#8B1A1A;font-weight:bold">గూగుల్ మ్యాప్స్‌లో చూడండి →</a></p>
+
 <div class="heading">సంప్రదించండి</div>
 <p style="font-size:15px;line-height:2"><a href="tel:+919441382846" style="color:#8B1A1A;font-weight:bold">📞 పెద్ద బావగారు: 94413 82846</a><br><a href="tel:+918886939456" style="color:#8B1A1A;font-weight:bold">📞 బావగారు: 88869 39456</a><br><a href="tel:+918466026335" style="color:#8B1A1A;font-weight:bold">📞 సోదరుడు: 84660 26335</a></p>
 <a class="btn green" href="https://wa.me/919441382846?text=Hi%2C%20I%20will%20attend%20Murali%20%26%20Rama%20wedding">💬 వాట్సాప్‌లో తెలియజేయండి</a>
